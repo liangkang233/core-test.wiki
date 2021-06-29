@@ -1,1 +1,1 @@
-[core](https://github.com/coreemu/core) is maintained by [coreemu](https://github.com/coreemu).
+[core](https://github.com/coreemu/core) 由 [coreemu](https://github.com/coreemu)进行维护
