@@ -1,0 +1,1 @@
+[core](https://github.com/coreemu/core) is maintained by [coreemu](https://github.com/coreemu).
